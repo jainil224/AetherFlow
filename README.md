@@ -2,8 +2,6 @@
 
 A premium, high-end landing page built with React, Vite, and Tailwind CSS. This project features a sophisticated 3D visual effect using video masking and seamless looping animations to create an immersive user experience.
 
-![GHBanner](https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6)
-
 ## ✨ Features
 
 - **Cinematic 3D Visuals**: Utilizes `mix-blend-screen` video overlays to create a depth effect where typography interacts with 3D elements.

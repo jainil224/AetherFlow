@@ -71,8 +71,9 @@ export default function App() {
             autoPlay
             muted
             playsInline
+            preload="auto"
             onEnded={handleForwardEnd}
-            className={`absolute h-[80%] w-full object-contain transition-opacity duration-300 ${isReversing ? 'opacity-0' : 'opacity-100'}`}
+            className={`absolute h-[80%] w-full object-contain ${isReversing ? 'invisible' : 'visible'}`}
           >
             <source src={forwardUrl} type="video/mp4" />
           </video>
@@ -82,8 +83,9 @@ export default function App() {
             ref={reverseVideoRef}
             muted
             playsInline
+            preload="auto"
             onEnded={handleReverseEnd}
-            className={`absolute h-[80%] w-full object-contain transition-opacity duration-300 ${isReversing ? 'opacity-100' : 'opacity-0'}`}
+            className={`absolute h-[80%] w-full object-contain ${isReversing ? 'visible' : 'invisible'}`}
           >
             <source src={reverseUrl} type="video/mp4" />
           </video>
